@@ -30,4 +30,4 @@ The platform focuses on everyday financial activities, particularly M-Pesa trans
 
 To make personal financial management more accessible and practical for Kenyans by building a platform that understands local money movement, especially M-Pesa transactions.
 
-Money Tracker aims to turn ordinary transaction records into meaningful financial information that helps people make better financial decisions.
+Money Tracker aims to turn ordinary transaction records into meaningful financial information that helps people make better financial decisions, and get accurate averages of their spendings
